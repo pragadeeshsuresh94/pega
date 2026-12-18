@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "pega-2x-connector": {
+      "command": "C:\\Users\\praga\\.local\\bin\\uv.exe",
+      "args": [
+        "--directory",
+        "C:\\Praga\\MCP\\pega-mcp-server",
+        "run",
+        "server.py"
+      ]
+    }
+  }
+}
